@@ -1,2 +1,2 @@
 print("vvce mysore")
-print("Amulya")
+print("Ammu")
